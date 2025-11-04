@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Cookie Club - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('menu') }}">Menu / Order</a>
+    <a href="{{ url_for('feedback') }}">Feedback</a>
+</nav>
+<section>
+    <h1>Welcome to The Cookie Club!</h1>
+    <p>Gourmet cookies baked with love.</p>
+    <img src="{{ url_for('static', filename='images/club-cookie.jpg') }}" alt="Cookies" width="400">
+</section>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Cookie Club - Feedback</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('menu') }}">Menu / Order</a>
+    <a href="{{ url_for('feedback') }}">Feedback</a>
+</nav>
+<section>
+    <h2>We value your feedback!</h2>
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br>
+        <label>Your feedback:</label><br>
+        <textarea name="message" required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+    <div>
+        <h3>Recent Feedback</h3>
+        {% for fb in feedbacks %}
+            <p><strong>{{ fb.name }}:</strong> {{ fb.msg }}</p>
+        {% endfor %}
+    </div>
+</section>
+</body>
+</html>

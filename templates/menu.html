@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Cookie Club - Menu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('menu') }}">Menu / Order</a>
+    <a href="{{ url_for('feedback') }}">Feedback</a>
+</nav>
+<section>
+    <h2>Our Cookie Menu</h2>
+    <form method="POST">
+        <div class="menu-container">
+            {% for cookie in cookies %}
+            <div class="cookie-card">
+                <h3>{{ cookie.name }}</h3>
+                <img src="{{ url_for('static', filename='images/' + cookie.img) }}" alt="{{ cookie.name }}" width="150">
+                <p>{{ cookie.desc }}</p>
+                <input type="checkbox" name="cookie" value="{{ cookie.name }}"> Add to Cart
+            </div>
+            {% endfor %}
+        </div>
+        <button type="submit">Order Now</button>
+    </form>
+    <h3>Your Cart</h3>
+    <ul>
+        {% for item in cart %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</section>
+</body>
+</html>

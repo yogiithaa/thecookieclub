@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #faf7f2;
+    padding: 20px;
+}
+nav {
+    background: #d2691e;
+    padding: 10px;
+}
+nav a {
+    color: #fff;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu-container {
+    display: flex;
+    gap: 20px;
+}
+.cookie-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.08);
+    text-align: center;
+}
+button {
+    background: #d2691e;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+section img {
+    border-radius: 8px;
+}
